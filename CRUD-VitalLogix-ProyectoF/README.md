@@ -8,7 +8,7 @@ Esta carpeta contiene todos los entregables de la actividad **CRUD en un framewo
 | :--- | :--- | :--- |
 | **Documento PDF** | [`Documentacion_VitalLogix_CRUD.pdf`](Documentacion_VitalLogix_CRUD.pdf) | Documentación completa: Funcionalidades, Componentes (con interfaces de entrada/salida, dependencias, artefactos y diagrama UML), Clases (con atributos, funciones, servicios y diagrama UML), Secuencias (6 diagramas UML) y Caso de Uso con enlace al video. |
 | **Documentación Javadoc** | [`javadoc/index.html`](javadoc/index.html) | Documentación HTML generada a partir de los comentarios Javadoc en español del código fuente Java. |
-| **Diagramas UML** | [`diagramas/`](diagramas/) | Diagramas UML en alta resolución (PNG y SVG) de Componentes, Clases y 6 Secuencias, además de copias de los modelos Astah (`.asta`). |
+| **Diagramas UML** | [`diagramas/README.md`](diagramas/README.md) | Índice organizado con diagramas Astah (`.asta`), Diagrama de Componentes, Clases y 6 Secuencias UML en alta resolución (PNG/SVG). |
 | **Código Fuente** | [`codigo-fuente/`](codigo-fuente/) | Backend Spring Boot 4 (Java 21 + MySQL 8.0 + Javadoc), Frontend React 19 + Vite + Tailwind (`ProductCrudTable.jsx`) y despliegue Docker (`docker-compose.yml`, `Dockerfile`, `.env.example`). |
 
 ## Funcionalidades Implementadas

@@ -1,6 +1,7 @@
 # Diagrama de Componentes — VitalLogix CRUD
 
 **Tipo:** Diagrama de Componentes (UML 2.5)  
+**Archivo Astah:** [ComponentDiagram_VitalLogix.asta](ComponentDiagram_VitalLogix.asta)  
 **Archivos generados:** [01_diagrama_componentes.png](uml/01_diagrama_componentes.png) | [01_diagrama_componentes.svg](uml/01_diagrama_componentes.svg)
 
 ## Descripción

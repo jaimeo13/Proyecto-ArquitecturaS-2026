@@ -29,6 +29,6 @@ El repositorio está organizado por entregas en carpetas públicas independiente
 - [Carpeta de la entrega (`CRUD-VitalLogix-ProyectoF/`)](CRUD-VitalLogix-ProyectoF/)
 - [Documentación Técnica Completa (PDF)](CRUD-VitalLogix-ProyectoF/Documentacion_VitalLogix_CRUD.pdf)
 - [Documentación Javadoc HTML (`javadoc/index.html`)](CRUD-VitalLogix-ProyectoF/javadoc/index.html)
-- [Diagramas UML (Componentes, Clases y Secuencias)](CRUD-VitalLogix-ProyectoF/diagramas/)
+- [Diagramas UML (Astah, Componentes, Clases y Secuencias)](CRUD-VitalLogix-ProyectoF/diagramas/README.md)
 - [Código Fuente Completo (`backend` + `frontend` + `Docker MySQL`)](CRUD-VitalLogix-ProyectoF/codigo-fuente/)
 - [Video Demostrativo en YouTube](https://youtu.be/D90ekEZowrc)
