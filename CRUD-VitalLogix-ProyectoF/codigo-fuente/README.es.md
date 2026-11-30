@@ -1,6 +1,6 @@
 # VitalLogix
 
-Sistema de gestión de farmacia construido por nuestro equipo con Java, PostgreSQL y React.
+Sistema de gestión de farmacia construido por nuestro equipo con Java (Spring Boot), MySQL 8.0 y React.
 
 ## Navegación
 
@@ -8,19 +8,17 @@ Sistema de gestión de farmacia construido por nuestro equipo con Java, PostgreS
 - [Español](README.es.md)
 - [Índice de documentación](docs/README.md)
 
-## Integrantes/Colaboradores:
+## Integrantes / Equipo (Grupo G4):
 
-- Manuel Avila Lombardi
-- José Rodolfo Hernandez Escamilla
-- Linda Natalia Loeza Suaste
-- Canche uicab perla noemi
+- Jaime Armando Osorio Muñoz
 - Luis Gilberto Dzib Pech
+- Wimon Rafael Solis Chen
 
 ## Documento Final 
-- [Ver Documento Final (PDF)](docs/VitalLogixDocumentoFinal.pdf)
+- [Ver Documento Final (PDF)](../Documentacion_VitalLogix_CRUD.pdf)
 
-## Demostración del Proyecto
-Puedes ver el video completo de demostración del proyecto [aquí (https://youtu.be/D90ekEZowrc)](https://youtu.be/D90ekEZowrc). Este video muestra el sistema en funcionamiento y ofrece un recorrido detallado tanto por los requisitos funcionales como por los no funcionales.
+## Video del funcionamiento total del proyecto
+Puedes ver el video del funcionamiento total del proyecto [aquí (https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ)](https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ). Saltar a la **Parte 2 en el [minuto 22:00](https://youtu.be/YbSmT7mUzmM?t=1320)** para ver la **PARTE 2** correspondiente a esta entrega.
 
 ## Enlaces Rápidos
 
@@ -40,7 +38,7 @@ preparamos una guía simplificada y sin tecnicismos innecesarios:
 
 👉**[Lee la guía paso a paso: COMO-FUNCIONA.md](COMO-FUNCIONA.md)**
 
-En este archivo explicamos de forma clara cómo se comunica PostgreSQL con el servidor en Java
+En este archivo explicamos de forma clara cómo se comunica la base de datos (MySQL 8.0) con el servidor en Java
 y cómo esa información llega al frontend en React.
 
 También lo utilizamos como bitácora visual para documentar la evolución del proyecto con capturas de interfaz,
@@ -50,7 +48,7 @@ y compartimos nuestra experiencia como equipo desarrollador en este viaje de apr
 
 - [backend/](backend/) API Spring Boot, modelo de dominio y servicios
 - [frontend/](frontend/) Interfaz React para inventario, ventas y administración
-- [desktop/](desktop/) Módulo desktop: reservado para trabajo futuro, actualmente vacío.
+- `desktop/` Módulo desktop: reservado para trabajo futuro, actualmente vacío.
 - [docs/](docs/) Centro de documentación del proyecto
 - [backend/src/main/java/com/vitallogix/backend/controller/CategoryController.java](backend/src/main/java/com/vitallogix/backend/controller/CategoryController.java) endpoints de administración de categorías
 - [frontend/src/components/CategoryManagementPanel.jsx](frontend/src/components/CategoryManagementPanel.jsx) panel de categorías para admin
@@ -117,13 +115,15 @@ Guía local para compartir este proyecto con una configuración gratuita y local
 - [Guía local para compartir demo gratis (Español)](docs/LOCAL_DEMO_SHARE_GUIDE_ES.txt)
 - [Índice de documentación](docs/README.md)
 
-### Diagramas en Astah
+### Diagramas UML y Astah
 
-- [Diagrama de casos de uso VitalLogix](docs/diagrams/UseCase%20VitalLogix.asta)
-- [Diagrama de clases VitalLogix](docs/diagrams/ClassDiagram%20VitalLogix.asta)
-- [Diagrama de Secuencia VitalLogix](docs/diagrams/SequenceDiagram%20Vitalogix.asta)
-- [Diagrama de actividad VitalLogix](docs/diagrams/Activity%20VitalLogix.asta.asta)
-- [Diagrama completo modelo VitalLogix](docs/diagrams/VitalLogixModelComplete.asta)
+- [Índice organizado de Diagramas UML (Astah, Componentes, Clases y Secuencias)](../diagramas/README.md)
+- [Diagrama de Componentes VitalLogix](../diagramas/ComponentDiagram_VitalLogix.asta)
+- [Diagrama de casos de uso VitalLogix](../diagramas/UseCase%20VitalLogix.asta)
+- [Diagrama de clases VitalLogix](../diagramas/ClassDiagram%20VitalLogix.asta)
+- [Diagrama de Secuencia VitalLogix](../diagramas/SequenceDiagram%20Vitalogix.asta)
+- [Diagrama de actividad VitalLogix](../diagramas/Activity%20VitalLogix.asta.asta)
+- [Diagrama completo modelo VitalLogix](../diagramas/VitalLogixModelComplete.asta)
 
 ### Notas del sistema
 
