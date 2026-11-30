@@ -19,8 +19,8 @@ Sistema de gestión de farmacia construido por nuestro equipo con Java, PostgreS
 ## Documento Final 
 - [Ver Documento Final (PDF)](docs/VitalLogixDocumentoFinal.pdf)
 
-## Demostración del Proyecto
-Puedes ver el video completo de demostración del proyecto [aquí (https://youtu.be/D90ekEZowrc)](https://youtu.be/D90ekEZowrc). Este video muestra el sistema en funcionamiento y ofrece un recorrido detallado tanto por los requisitos funcionales como por los no funcionales.
+## Video del funcionamiento total del proyecto
+Puedes ver el video del funcionamiento total del proyecto [aquí (https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ)](https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ). Saltar a la **Parte 2 en el [minuto 22:00](https://youtu.be/YbSmT7mUzmM?t=1320)** para ver la **PARTE 2** correspondiente a esta entrega.
 
 ## Enlaces Rápidos
 

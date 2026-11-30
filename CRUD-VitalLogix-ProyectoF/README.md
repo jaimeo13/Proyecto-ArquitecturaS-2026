@@ -33,6 +33,7 @@ npm --prefix frontend run dev
 - Backend API: `http://localhost:8080/api/products`
 - Credenciales Admin por defecto: `admin1` / `admin123` (Usuario estándar: `user1` / `user123`)
 
-## Video Demostrativo
+## Video del Funcionamiento Total del Proyecto
 
-- [Ver demostración en YouTube](https://youtu.be/D90ekEZowrc) *(versión base de VitalLogix; se actualizará con la grabación final de la vista CRUD en MySQL)*
+- [Ver video completo en YouTube](https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ)
+- **Nota:** Saltar a la **Parte 2 en el [minuto 22:00](https://youtu.be/YbSmT7mUzmM?t=1320)** para ver la **PARTE 2** correspondiente a esta entrega (CRUD sobre MySQL, casillas de verificación, modificar en masa, eliminar seleccionados, manejo de excepciones y funcionalidades extra).

@@ -16,8 +16,8 @@ Pharmacy management platform built by our team with Java, PostgreSQL, and React.
 ## Final Document 
 - [View Final Document (PDF)](docs/VitalLogixDocumentoFinal.pdf)
 
-## Project Demonstration
-You can watch the full project demonstration video here: [https://youtu.be/D90ekEZowrc](https://youtu.be/D90ekEZowrc). This video showcases the system in action and provides a detailed walkthrough of both the functional and non-functional requirements.
+## Full Project Demonstration Video
+You can watch the full project demonstration video here: [https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ](https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ). Jump to **Part 2 at [minute 22:00](https://youtu.be/YbSmT7mUzmM?t=1320)** to view **PART 2** corresponding to this delivery.
 
 ## Quick Links
 
