@@ -1,6 +1,6 @@
 # VitalLogix
 
-Pharmacy management platform built by our team with Java, PostgreSQL, and React.
+Pharmacy management platform built by our team with Java (Spring Boot), MySQL 8.0, and React.
 
 ## Navigation
 
@@ -8,13 +8,13 @@ Pharmacy management platform built by our team with Java, PostgreSQL, and React.
 - [Español](README.es.md)
 - [Documentation Index](docs/README.md)
 
-## Members/Contributors:
-- Wimon Rafael Solis Chen
+## Members / Team (Group G4):
 - Jaime Armando Osorio Muñoz
 - Luis Gilberto Dzib Pech
+- Wimon Rafael Solis Chen
 
 ## Final Document 
-- [View Final Document (PDF)](docs/VitalLogixDocumentoFinal.pdf)
+- [View Final Document (PDF)](../Documentacion_VitalLogix_CRUD.pdf)
 
 ## Full Project Demonstration Video
 You can watch the full project demonstration video here: [https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ](https://youtu.be/YbSmT7mUzmM?si=nM90kD-OWyUGdvQZ). Jump to **Part 2 at [minute 22:00](https://youtu.be/YbSmT7mUzmM?t=1320)** to view **PART 2** corresponding to this delivery.
@@ -25,7 +25,7 @@ You can watch the full project demonstration video here: [https://youtu.be/YbSmT
 - [Frontend](frontend/)
 - Desktop module: reserved for future work, currently empty.
 - [Documentation](docs/)
-- [View Final Document (PDF)](docs/VitalLogixDocumentoFinal.pdf)
+- [View Final Document (PDF)](../Documentacion_VitalLogix_CRUD.pdf)
 
 ## Overview
 
@@ -37,7 +37,7 @@ For Spanish-speaking beginners and non-technical readers, we provide a simplifie
 
 - 👉 **[COMO-FUNCIONA.md](COMO-FUNCIONA.md)**
 
-This guide explains the full data flow (React -> Spring Boot -> PostgreSQL) in plain language.
+This guide explains the full data flow (React -> Spring Boot -> MySQL 8.0) in plain language.
 
 We also use it as a visual project journal (screenshots and timeline of the app evolution),
 and we share our experience as a development team in this learning and growth journey.
@@ -46,7 +46,7 @@ and we share our experience as a development team in this learning and growth jo
 
 - [backend/](backend/) Spring Boot API, domain model, and services
 - [frontend/](frontend/) React UI for inventory, sales, and administration
-- [desktop/](desktop/) Desktop module: reserved for future work, currently empty.
+- `desktop/` Desktop module: reserved for future work, currently empty.
 - [docs/](docs/) Project documentation hub
 - [backend/src/main/java/com/vitallogix/backend/controller/CategoryController.java](backend/src/main/java/com/vitallogix/backend/controller/CategoryController.java) category administration endpoints
 - [frontend/src/components/CategoryManagementPanel.jsx](frontend/src/components/CategoryManagementPanel.jsx) admin category panel
@@ -107,13 +107,15 @@ Local guide to run and share this project with a free local setup:
 - [Documentation Index](docs/README.md)
 - [Local free demo sharing guide (English)](docs/LOCAL_DEMO_SHARE_GUIDE_EN.txt)
 
-### Astah Diagrams
+### UML & Astah Diagrams
 
-- [VitalLogix Use Case Diagram](docs/diagrams/UseCase%20VitalLogix.asta)
-- [VitalLogix Class Diagram](docs/diagrams/ClassDiagram%20VitalLogix.asta)
-- [VitalLogix Sequence Diagram](docs/diagrams/SequenceDiagram%20Vitalogix.asta)
-- [VitalLogix Activity Diagram](docs/diagrams/Activity%20VitalLogix.asta.asta)
-- [VitalLogix Full Model Diagram](docs/diagrams/VitalLogixModelComplete.asta)
+- [Organized UML Diagrams Index (Astah, Component, Class & Sequence Diagrams)](../diagramas/README.md)
+- [VitalLogix Component Diagram](../diagramas/ComponentDiagram_VitalLogix.asta)
+- [VitalLogix Use Case Diagram](../diagramas/UseCase%20VitalLogix.asta)
+- [VitalLogix Class Diagram](../diagramas/ClassDiagram%20VitalLogix.asta)
+- [VitalLogix Sequence Diagram](../diagramas/SequenceDiagram%20Vitalogix.asta)
+- [VitalLogix Activity Diagram](../diagramas/Activity%20VitalLogix.asta.asta)
+- [VitalLogix Full Model Diagram](../diagramas/VitalLogixModelComplete.asta)
 
 ### System Notes
 

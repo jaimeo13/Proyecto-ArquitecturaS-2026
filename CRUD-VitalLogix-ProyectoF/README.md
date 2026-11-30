@@ -2,6 +2,12 @@
 
 Esta carpeta contiene todos los entregables de la actividad **CRUD en un framework** basados en la arquitectura de **VitalLogix**.
 
+## Integrantes del Equipo (Grupo G4)
+
+- **Osorio Muñoz, Jaime Armando** (`@jaimeo13`)
+- **Dzib Pech, Luis Gilberto** (`@LuisGilDzib`)
+- **Solis Chen, Wimon Rafael**
+
 ## Contenido de la Entrega
 
 | Elemento | Ruta | Descripción |
@@ -13,8 +19,8 @@ Esta carpeta contiene todos los entregables de la actividad **CRUD en un framewo
 
 ## Funcionalidades Implementadas
 
-- **Inicio directo con tabla MySQL:** Muestra al abrir la app los registros de la tabla `products` (`id`, `code`, `name`, `category`, `price`, `stock`, `expiration_date`), con 12 productos sembrados automáticamente en el primer arranque.
-- **Selección múltiple y eliminación masiva:** Casilla de verificación por fila + casilla maestra + botón superior rojo **Eliminar (N)** (`DELETE /api/products/batch`).
+- **Tabla CRUD conectada a MySQL:** Al iniciar sesión como administrador (`admin1` / `admin123`), muestra en la vista **📦 Modificar en masa** los registros de la tabla `products` (`id`, `code`, `name`, `category`, `price`, `stock`, `expiration_date`), con 12 productos sembrados automáticamente en el primer arranque.
+- **Selección múltiple, edición y eliminación masiva:** Casilla de verificación por fila + casilla maestra + botones superiores **Editar seleccionados** (`PATCH /api/products/batch`) y **Eliminar (N)** (`DELETE /api/products/batch`).
 - **CRUD completo:** Botón superior verde **+ Nuevo Producto** y acciones por fila (**Ver detalle**, **Editar**, **Eliminar**).
 - **Manejo de excepciones:** `ResourceNotFoundException` (404), `DuplicateResourceException` (409), `BusinessConflictException` (409), `InvalidOperationException` (400), validación `@Valid` (400) y violaciones de integridad de MySQL (409) centralizadas en `GlobalExceptionHandler` (`ApiError`).
 - **Funcionalidades extra:** Paginación real en servidor (`Spring Data Pageable`), búsqueda en vivo y filtro por categoría, sesiones y autenticación JWT (`ADMIN`/`USER`), ventanas flotantes (modales), tarjetas KPI, notificaciones toast y módulos adicionales de farmacia (Ventas, Clientes, Categorías, Campañas).
