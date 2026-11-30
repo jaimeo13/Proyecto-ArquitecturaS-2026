@@ -10,7 +10,7 @@ El repositorio está organizado por entregas en carpetas públicas independiente
 | Foto | Nombre Completo | Rol / GitHub |
 | :---: | :--- | :--- |
 | <img src="img/integrantes/jaime-osorio.svg" width="96" alt="Jaime A. Osorio Muñoz" /> | **Osorio Muñoz, Jaime A.** | Desarrollador / Arquitectura (`@jaimeo13`) |
-| <img src="img/integrantes/luis-dzib.svg" width="96" alt="Luis Gilberto Dzib Pech" /> | **Dzib Pech, Luis Gilberto** | Desarrollador / Arquitectura (`@LuisGilDzib`) |
+| <img src="img/integrantes/luis-dzib.jpg" width="96" alt="Luis Gilberto Dzib Pech" /> | **Dzib Pech, Luis Gilberto** | Desarrollador / Arquitectura (`@LuisGilDzib`) |
 | <img src="img/integrantes/wimon-solis.svg" width="96" alt="Wimon Rafael Solis Chen" /> | **Solis Chen, Wimon Rafael** | Desarrollador / Arquitectura |
 
 
