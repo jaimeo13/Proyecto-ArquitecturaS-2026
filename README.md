@@ -11,7 +11,7 @@ El repositorio está organizado por entregas en carpetas públicas independiente
 | :---: | :--- | :--- |
 | <img src="img/integrantes/jaime-osorio.jpg" width="96" alt="Jaime Armando Osorio Muñoz" /> | **Osorio Muñoz, Jaime Armando** | Desarrollador / Arquitectura (`@jaimeo13`) |
 | <img src="img/integrantes/luis-dzib.jpg" width="96" alt="Luis Gilberto Dzib Pech" /> | **Dzib Pech, Luis Gilberto** | Desarrollador / Arquitectura (`@LuisGilDzib`) |
-| <img src="img/integrantes/wimon-solis.jpg" width="96" alt="Wimon Rafael Solis Chen" /> | **Solis Chen, Wimon Rafael** | Desarrollador / Arquitectura |
+| <img src="img/integrantes/wimon-solis.jpg" width="96" alt="Wimon Rafael Solis Chen" /> | **Solis Chen, Wimon Rafael** | Desarrollador / Arquitectura (`@Wimon77`) |
 
 
 ---
